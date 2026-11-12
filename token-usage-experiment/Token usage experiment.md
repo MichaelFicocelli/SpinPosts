@@ -15,7 +15,7 @@ This one sounds like a joke and I did not expect it to work. The prompt:
 
     CAVEMAN MODE. Talk caveman. Drop 'the', 'a', 'is', 'are', 'that', 'to', 'of' when meaning still clear. Short words. Grunt-style. THINK in caveman too, not just output. Save word. Save token. Still solve task correctly.
 
-Response tokens dropped by about 25% on average, and accuracy did not move. The model rewrites its own thinking style, drops articles and stopwords, and stays coherent. There is a floor to how much you can cut this way (code and JSON aren't affected), but for prose-heavy answers it's a free win. It's ridiculous. It works. Credit to juliusbrussee/caveman on GitHub for the idea.
+Response tokens dropped by about 25% on average, and accuracy did not move. The model rewrites its own thinking style, drops articles and stopwords ("the," "and," "is," "in"), and stays coherent. There is a floor to how much you can cut this way, since code and JSON aren't affected, but for prose-heavy answers it's a free win. It's ridiculous. There wasn't even a drop in accuracy. (Credit to juliusbrussee/caveman on GitHub for the idea.)
 
 
 Strip filler from the input
@@ -25,7 +25,7 @@ For long inputs, run them through a stopword-stripping preprocessor before sendi
 
 Cap the output length
 
-The single biggest prompt lever was also the most low-tech one. Prepend this to the prompt:
+The single biggest token-saving style was the most low-tech one. Prepend this to the prompt:
 
     OUTPUT CONSTRAINTS: Respond in the minimum tokens possible. No preamble, disclaimers, restating, or closing remarks. Hard cap: 150 output tokens. Use terse bullets, short phrases, or JSON as fits the task.
 
