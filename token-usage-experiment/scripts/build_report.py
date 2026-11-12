@@ -568,6 +568,7 @@ def render_page():
     a { color: #93c5fd; }
     code { background: #111827; padding: 1px 5px; border-radius: 3px; font-size: 12px; }
     .subtitle { color: #94a3b8; margin: 0 0 8px; }
+    .byline { color: #cbd5e1; margin: 0 0 6px; font-size: 14px; }
     .stats { display: flex; gap: 16px; margin: 20px 0 32px; flex-wrap: wrap; }
     .stat { background: #111827; border: 1px solid #1f2937; padding: 12px 16px; border-radius: 6px; min-width: 130px; }
     .stat-label { color: #9ca3af; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }
@@ -676,6 +677,7 @@ def render_page():
     body = f"""
     <main>
         <h1>Token-usage vs task-success experiment</h1>
+        <p class="byline">By Michael Ficocelli, Valerie Nielson, and Maya Malavasi</p>
         <p class="subtitle">Comparing 3 Claude models + Copilot + 2 Codex models × up to 8 prompt conditions × 6 tasks ({total_runs} runs; {good_runs} usable).</p>
 
         <section class="abstract">
