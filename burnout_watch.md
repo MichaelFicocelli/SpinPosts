@@ -66,63 +66,56 @@ How do the devs feel?
 
 It's Totally Fine (Until It Isn't): Spotting burnout as a tech lead
 
-Burnout is everywhere in corporate America, and software is one of the worst offenders. As a tech lead, it's one of the risks to your project that never shows up on the board - and it is far easier to catch early, in your team and in yourself, than to recover from once someone hits the wall.
+Have you ever had a stretch where every day felt a little harder than the one before? Where even simple tasks took everything you had just to get started? Burnout is extremely common in every field in corporate America, and software in particular is a big one. It is also very sneaky - it's never the same thing twice, and if you ask ten people who have lived through it, you'll get ten different stories. As a tech lead, it is one of the biggest risks your project can face that never shows up on the board. The good news is that it is much easier to catch early, in your team and in yourself, than it is to recover from once someone hits the wall.
 
 
 I didn't see it coming
 
-A deadline was approaching, and I was constantly context switching. I got a little less done each day, so gradually that I didn't notice. It got harder to want to get anything done, and harder to focus in meetings. I didn't care about things as much as I used to, and I wasn't sleeping well. It progressed so slowly that none of it felt abnormal. Then one day, I couldn't gather the energy to go to work at all.
+I thought the slow grind was normal. A deadline was approaching, and I was constantly context switching. I got a little less done each day, so gradually that I didn't even notice. It was hard to want to get stuff done, and hard to focus in meetings. I didn't care about things as much as I used to, and I generally got poor sleep. It progressed so slowly that none of it felt abnormal. Then one day, I couldn't even gather the energy to go to work.
 
-Until that day, I never once felt "burned out" the way I had heard it described. Everything was totally fine, until it wasn't.
+Until then, at no point did I feel "burned out" the way I had heard it described. It was totally fine - until it wasn't.
 
 
-What it actually looks like
+What burnout actually looks like
 
-The WHO describes burnout in three parts: exhaustion, mental distance from your job, and reduced effectiveness at work. [1] Most of us only watch for the first one. The distance often shows up earlier. A shift from "this work is hard" to not wanting to do the work at all is the biggest warning sign I look for.
+The [WHO describes burnout](https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases) in three parts: exhaustion, mental distance from your job, and reduced effectiveness at work. Many of us watch for people looking drained, but the distance often shows up earlier. The biggest warning sign I look for is a shift from "this work is hard" to not wanting to do the work at all. If I start to hear that in retro, in standup, or just in conversation, that is a red flag for me.
 
-Day to day, it looks like people running out of spoons before the day is over. Every day feels a little harder than the one before. Hours creep up to cover for slower work, or they quietly drop off as someone shows up a little later each morning. Negativity creeps into standup and retro. People can't get started, and dread work before the day even begins.
+Day to day, it often looks like people simply don't have enough spoons to get through the day. Every day feels harder than the previous one. Hours creep up to cover for slower work, or they quietly drop off as someone shows up a little later each morning. Negativity starts to show up in meetings, people can't bring themselves to get started, and they dread work before the day even begins.
 
-For leads, it often looks like your calendar. Three things scheduled over your lunch block. Doing two other things during every meeting and losing track of all of them. A week view that is a solid block of color. When the day is all meetings, the real work moves to nights and weekends, and that doesn't last.
+For leads, it often looks like your calendar. Do you have three different things scheduled over your lunch block? Are you doing two other things during every meeting, and losing track of all of them? Is your week view just a solid block of color? When the day is all meetings, the real work gets pushed to nights and weekends - and that is not sustainable for the duration of a project, let alone a career.
 
 
 Not everything is burnout
 
-There are plenty of other reasons someone's energy or schedule might change. A new kid, a move, an illness, living through another plague - life happens, and that is very different from work grinding you down. Some people love working 50 hours a week, and some do their best work under pressure. That's fine!
+There are plenty of other reasons someone might have a downswing, or their schedule might change. A new kid, a move, an illness, living through another plague - life happens, and that is often very different than work grinding you down. Some people genuinely love working 50 hours a week, and some do their best work under pressure. That's okay!
 
-As a tech lead, you are not a psychiatrist. Don't diagnose yourself, and definitely don't diagnose your teammates. What you can do is be an active listener and give people a comfortable place to talk. Sometimes someone will bring you something that has very little to do with work, and that's okay. Validate them, ask curious questions, and be there for them. Compassion helps regardless, even if the cause is something else.
+It is very important to remember that as a tech lead, you are not a psychiatrist or a psychologist. Don't diagnose yourself, and definitely don't diagnose your teammates. What you can do is be an active listener and give people a comfortable place to talk with you. Sometimes someone will come to you with something that has very little to do with work, and that's okay too. Roll with it - validate them, ask good curious questions, and be there for them. Compassion is helpful whether or not it's burnout.
 
 
-Watch for change, not personality
+Watch for changes
 
-What I try to catch is a change. Someone who has always been quiet in standup is fine; someone who got quiet is a signal. Some people like to juggle a lot of things at once, and some like to focus on one thing and set everything else aside. Either works, as long as it's consistent. What I watch for is something new compared to last week or last month: quieter in standup, checked out in retro, slower PRs, commits at odd hours.
+The key thing to catch is a change. Someone who has always been quiet in standup is fine, but someone who GOT quiet is a signal. Some people prefer to juggle a lot of things at once, and some like to focus on one thing at a time and set everything else aside. Either is fine, as long as it is consistent and it's working. What you want to notice is something new compared to last week or last month: quieter in standup, checked out in retro, slower PRs, or commits showing up at odd hours.
 
-To see a change, you need to know everyone's baseline, and the best place to learn it is regular 1:1s. (I'll be the first to admit I've fallen behind on these.) Ask what each person needs to do their best work, and where they get stuck. Ask how you are doing as their lead. Ask again every month or quarter, because the answers change.
+To see a change, you need to know everyone's baseline, and the best place to learn it is in regular 1:1s. (I'll be the first to say I've been behind on these!) Ask what each person needs to do their best work, and where they get stuck. Ask how you are doing as their lead. It's worth asking again every month or quarter, because the answers will change.
 
 
 Don't run the team at redline
 
-Years ago, I was on a project that was making all the mistakes at the same time. The deadline was set without consulting any engineers. Everything was the highest priority, all three work tracks were running at once, and I was the only senior on the team. We had been doing way too much in too little time for weeks. When the final crunch came, we had nothing left to draw on. We almost missed the release because of it.
+Many years ago, I was on a project for a client that was making all the mistakes at the same time. They came up with a tight deadline without consulting any engineers. Everything was the highest priority, all three of our work tracks were running at once, and I was the only senior on the team. We had been doing way too much in too little time for weeks. When the final crunch came, there was nothing left to draw on. We almost missed the release, and had to cut a feature.
 
-Don't try to squeeze everything out of your team. Running at 70-80% of maximum capacity leaves you another gear to shift into when you really need to pull out all the stops. A team that has been in survival mode for months can't jump into a war room, and that is exactly when things catch fire.
+Don't try to squeeze everything out of your team. Running at 70-80% of maximum capacity is what gives you another gear to shift into when you really need to pull out all the stops. A team that has been in survival mode for months can't jump into a war room and get it done - and that is exactly when everything catches fire.
 
 
 What you can do about it
 
-Telling someone to take care of themselves doesn't fix much if their workload stays the same. As a lead, you can change the work itself:
+Telling someone to "take care of yourself" doesn't do much if their workload stays exactly the same. As a lead, you have the power to change the work itself. Rescope, and push back on deadlines with the client or PM when you need to. Rotate the unfun work, too. It's easy for one person to become the expert on something, and then every time somebody has to go fix the database again, it's always that one person. Protect focus time for your team and for yourself - real, dedicated time during the work day, not at night or at home.
 
-- Rescope, and push back on deadlines with the client or PM when you need to.
-- Rotate the unfun work. It's easy for one person to become the expert on something, and then every time somebody has to go fix the database again, it's always them.
-- Protect focus time, for your team and for yourself. Real, dedicated time during the work day, not at night or at home.
+Then do the same for yourself: delegate, say no, and take the PTO. Leads set the tone! The energy you bring into a meeting spreads to the whole team, and if you send messages at 11pm and never take a day off, your team will read that as the expectation no matter what you say out loud. It matters for the project, too. A burned-out lead is a key player who may not be there right when things get hard.
 
-Then do the same for yourself: delegate, say no, and take the PTO. Leads set the tone. The energy you bring into a meeting spreads to the whole team, and if you send messages at 11pm and never take a day off, your team will read that as the expectation no matter what you say out loud. It matters for the project too. A burned-out lead is a key player who may not be there right when things get hard.
-
-And if someone is struggling, reach out to them. You won't magically make everything better, but you can make room for them to take what they need: time off, a lighter sprint, a break from the hardest tickets. There are plenty of us to cover and rotate, and nobody has to carry everything alone.
+And if someone is struggling, reach out to them. You're not going to magically make everything better, but you can make room for them to take what they need: time off, a lighter sprint, a break from the hardest tickets. There are plenty of us to cover and rotate, and nobody ever has to take on everything on their own.
 
 
 Your homework
 
-Take a walk. Chat with your teammates. Use your PTO - that's what it's for. And in your next 1:1, ask: what's draining you right now, and what lets you do your best work?
+Burnout is sneaky, but it doesn't have to catch your team by surprise. A little time spent early - a good question in a 1:1, a rotated ticket, a protected afternoon - will be paid back many times over when the big crunch finally comes. So take a walk. Chat with your teammates. Use your PTO - that's what it's for. And in your next 1:1, ask: what's draining you right now, and what lets you do your best work?
 
-
-[1] Burn-out is defined by exhaustion, mental distance or cynicism about one's job, and reduced professional efficacy
-https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases
