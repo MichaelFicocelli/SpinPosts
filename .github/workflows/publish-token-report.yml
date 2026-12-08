@@ -6,7 +6,7 @@ on:
   push:
     branches: [main]
     paths:
-      - token-usage-experiment/report.html
+      - ../../completed posts plus/token-usage-experiment/report.html
       - .github/workflows/publish-token-report.yml
   workflow_dispatch:
 
